@@ -1,0 +1,928 @@
+html, body{
+
+    margin:0;
+
+    padding:0;
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+}
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+    font-family:'Poppins',sans-serif;
+    overflow:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:500px;
+    padding:35px;
+    text-align:center;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+h1{
+    font-family:'Dancing Script',cursive;
+    font-size:45px;
+    color:#b3003b;
+}
+
+p{
+    margin-top:20px;
+    color:#5a0033;
+    line-height:1.6;
+}
+
+button{
+    margin-top:30px;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:#b3003b;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.heart{
+    position:absolute;
+    color:#ff2e63;
+    animation:float 6s infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+    50%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-10vh);
+        opacity:0;
+    }
+}
+.container{
+    margin: auto;
+    position: relative;
+    left: 0;
+    right: 0;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+h1, p, button{
+    text-align:center;
+}
+.envelope-screen{
+    min-height:100vh;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.glass-card{
+    width:90%;
+    max-width:500px;
+    margin:auto;
+    text-align:center;
+}
+.envelope{
+    font-size:70px;
+    cursor:pointer;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    animation:pulse 2s infinite;
+}
+
+.envelope span{
+    font-size:16px;
+    margin-top:10px;
+    color:#8b0038;
+    font-family:'Poppins',sans-serif;
+}
+
+@keyframes pulse{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.08);
+    }
+}
+.envelope.opening{
+    animation:openGift 0.8s forwards;
+}
+
+@keyframes openGift{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.3) rotate(10deg);
+    }
+    100%{
+        transform:scale(0);
+        opacity:0;
+    }
+}
+.story{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+#storyTitle,
+#storyText{
+    text-align:center;
+    width:90%;
+    margin:auto;
+}
+
+#choiceButtons{
+    justify-content:center;
+}
+#story{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+#story > *{
+    text-align:center;
+    margin-left:auto;
+    margin-right:auto;
+}
+#story{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+}
+
+#storyTitle{
+    font-family:'Dancing Script',cursive;
+    font-size:45px;
+    color:#b3003b;
+    margin-bottom:20px;
+}
+
+#storyText{
+    font-size:18px;
+    line-height:1.8;
+    color:#5a0033;
+    max-width:350px;
+}
+
+#choiceButtons button{
+    margin:15px;
+    padding:12px 28px;
+    border-radius:25px;
+    border:none;
+    background:#b3003b;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#choiceButtons button:hover{
+    transform:scale(1.1);
+}
+#processing{
+    position:fixed;
+    inset:0;
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    z-index:10;
+}
+
+#processing h2{
+    font-family:'Dancing Script',cursive;
+    font-size:42px;
+    margin-bottom:25px;
+}
+
+#processing p{
+    font-size:18px;
+    margin-top:20px;
+}
+
+.loading-bar{
+    width:260px;
+    height:18px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    margin:auto;
+}
+
+.loading-fill{
+    height:100%;
+    width:0%;
+    animation:loading 3s infinite;
+}
+
+@keyframes loading{
+    0%{
+        width:0%;
+    }
+    100%{
+        width:100%;
+    }
+}
+#processing{
+    position:fixed;
+    inset:0;
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    z-index:100;
+}
+
+#processing h2{
+    font-family:'Dancing Script',cursive;
+    font-size:40px;
+    color:#b3003b;
+}
+
+#processingText{
+    margin-top:20px;
+    font-size:18px;
+    color:#5a0033;
+}
+
+.loading-bar{
+    width:260px;
+    height:16px;
+    margin-top:25px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.loading-fill{
+    height:100%;
+    width:0;
+    background:#b3003b;
+    animation:load 3s linear infinite;
+}
+
+@keyframes load{
+    from{
+        width:0;
+    }
+    to{
+        width:100%;
+    }
+}
+#processingText{
+    margin-top:10px;
+    transform:translateY(-20px);
+}
+#drama{
+    position:fixed;
+    inset:0;
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    z-index:20;
+}
+
+#dramaTitle{
+    font-family:'Dancing Script',cursive;
+    font-size:45px;
+    color:#b3003b;
+}
+
+#dramaText{
+    margin-top:20px;
+    font-size:20px;
+    color:#5a0033;
+}
+#dateInvite{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    z-index:20;
+}
+
+#dateInvite h2{
+    font-family:'Dancing Script',cursive;
+    font-size:45px;
+    color:#b3003b;
+}
+
+#dateInvite p{
+    font-size:20px;
+    color:#5a0033;
+    max-width:350px;
+    margin:20px auto;
+}
+
+#dateInvite button{
+    margin:10px;
+    padding:12px 28px;
+    border-radius:25px;
+    border:none;
+    background:#b3003b;
+    color:white;
+    font-size:16px;
+}
+#datePlanner{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    z-index:20;
+}
+
+#datePlanner h2{
+    font-family:'Dancing Script',cursive;
+    font-size:45px;
+    color:#b3003b;
+}
+
+#datePlanner p{
+    font-size:18px;
+    color:#5a0033;
+    margin:15px;
+}
+
+#datePlanner input,
+#datePlanner select{
+    margin:10px;
+    padding:12px;
+    border-radius:20px;
+    border:none;
+    font-size:16px;
+}
+
+#datePlanner button{
+    margin-top:15px;
+    padding:12px 28px;
+    border-radius:25px;
+    border:none;
+    background:#b3003b;
+    color:white;
+    font-size:16px;
+}
+.music-box{
+    margin:20px;
+    padding:18px 25px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(10px);
+    font-size:20px;
+    color:#b3003b;
+    animation:pulse 2s infinite;
+}
+
+.music-box span{
+    font-size:14px;
+    color:#5a0033;
+}
+
+@keyframes pulse{
+    50%{
+        transform:scale(1.05);
+    }
+}
+#kissGame{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    z-index:20;
+}
+
+#kissGame h2{
+    font-family:'Dancing Script',cursive;
+    font-size:45px;
+    color:#b3003b;
+}
+
+#kissGame p{
+    font-size:20px;
+    color:#5a0033;
+    margin:20px;
+}
+
+#kissGame button{
+    margin:12px;
+    padding:12px 30px;
+    border-radius:25px;
+    border:none;
+    background:#b3003b;
+    color:white;
+    font-size:16px;
+}
+#confirmed{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    z-index:30;
+}
+
+#confirmed h2{
+    font-family:'Dancing Script',cursive;
+    font-size:45px;
+    color:#b3003b;
+}
+
+#confirmed p{
+    font-size:18px;
+    color:#5a0033;
+    margin:20px;
+}
+
+#confirmed button{
+    padding:12px 30px;
+    border-radius:25px;
+    border:none;
+    background:#b3003b;
+    color:white;
+    font-size:16px;
+}
+#memory{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    z-index:20;
+}
+
+#memory h2{
+    font-family:'Dancing Script',cursive;
+    font-size:45px;
+    color:#b3003b;
+}
+
+#memory p{
+    font-size:18px;
+    color:#5a0033;
+    margin:20px;
+}
+
+.memory-box{
+    margin-top:20px;
+    font-size:50px;
+}
+.celebrate{
+
+    font-size:40px;
+
+    animation:pulse 1s infinite;
+
+    margin:20px;
+
+}
+
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.2);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+#drama{
+    padding:25px;
+}
+
+#dramaText{
+    max-width:340px;
+    margin:20px auto;
+    line-height:1.8;
+}
+
+#dramaButtons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+html, body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    touch-action:none;
+}
+
+#story,
+#processing,
+#dateInvite,
+#datePlanner,
+#confirmed,
+#kissGame,
+#drama,
+#memory{
+
+    position:fixed;
+    inset:0;
+
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    padding:25px;
+    box-sizing:border-box;
+
+    overflow:hidden;
+}
+#memory{
+    padding:30px;
+}
+
+#memoryTitle{
+    font-family:'Dancing Script',cursive;
+    font-size:42px;
+    color:#b3003b;
+    margin-bottom:25px;
+}
+
+#memoryText{
+    max-width:380px;
+    line-height:1.9;
+    font-size:18px;
+    color:#5a0033;
+    text-align:center;
+    margin:0 auto;
+    overflow-y:auto;
+    max-height:60vh;
+    padding-right:8px;
+}
+
+#nextMemory{
+    margin-top:30px;
+}
+#finalSurprise{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    padding:25px;
+
+    z-index:50;
+
+}
+
+#finalSurprise h1{
+
+    font-size:46px;
+
+    color:#b3003b;
+
+    margin-bottom:25px;
+
+}
+
+#finalText{
+
+    font-size:24px;
+
+    line-height:2;
+
+    max-width:420px;
+
+}
+
+#finalSurprise h2{
+
+    margin-top:25px;
+
+    color:#8b0038;
+
+}
+
+#restartBtn{
+
+    margin-top:35px;
+
+}
+#finalSurprise{
+
+    background:linear-gradient(135deg,#3d0b1f,#6b1f45,#b84d7c);
+
+}
+
+#finalContent{
+
+    width:90%;
+
+    max-width:500px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+#line1,
+#line2,
+#line3,
+#line4,
+#line5,
+#restartBtn{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:
+        opacity 1.2s ease,
+        transform 1.2s ease;
+
+    margin:12px 0;
+
+}
+#finalContent h1{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:55px;
+
+    color:white;
+
+}
+#finalContent h2{
+
+    font-size:28px;
+
+    color:white;
+
+}
+#finalContent h3{
+
+    font-size:22px;
+
+    color:#ffe2ec;
+
+}
+#confetti{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}
+
+.confetti{
+
+    position:absolute;
+
+    top:-20px;
+
+    width:10px;
+
+    height:18px;
+
+    border-radius:3px;
+
+    animation:fall linear forwards;
+    box-sizing:border-box;
+
+}
+
+@keyframes fall{
+
+    from{
+
+        transform:translateY(-20px) rotate(0deg);
+
+    }
+
+    to{
+
+        transform:translateY(110vh) rotate(720deg);
+
+    }
+
+}
+#musicBtn{
+
+    position:fixed;
+
+    top:20px;
+
+    right:20px;
+
+    padding:12px 22px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.22);
+
+    backdrop-filter:blur(15px);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:8px;
+
+    cursor:pointer;
+
+    z-index:999;
+
+    transition:.3s;
+
+}
+
+#musicBtn:hover{
+
+    transform:scale(1.06);
+
+}
+.fadeOut{
+
+    animation:fadeOut .45s ease forwards;
+
+}
+
+.fadeIn{
+
+    animation:fadeIn .45s ease forwards;
+
+}
+
+@keyframes fadeOut{
+
+    from{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        opacity:0;
+        transform:translateY(10px);
+
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(10px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+/* ---------- GLOBAL SMOOTHNESS ---------- */
+
+
+button{
+
+    transition:all .25s ease;
+
+}
